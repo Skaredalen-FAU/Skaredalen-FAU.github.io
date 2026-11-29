@@ -34,6 +34,8 @@ const sider = defineCollection({
     bilde: tekst,
     // moter
     neste_mote: z.date().nullable().optional(),
+    avlyst: z.boolean().nullable().optional(),
+    avlyst_tekst: tekst,
     klokkeslett: tekst,
     sted: tekst,
     deltakere: tekst,

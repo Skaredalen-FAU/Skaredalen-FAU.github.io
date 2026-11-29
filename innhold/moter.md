@@ -3,6 +3,9 @@ tittel: Møter
 ingress: FAU møtes jevnlig gjennom skoleåret. Møteinnkallinger og referater deles i Facebook-gruppen vår.
 # Skriv datoen slik: 2026-11-24. La feltet stå tomt hvis datoen ikke er bestemt.
 neste_mote: 2026-12-02
+# Sett til true hvis møtet utgår. Datoen vises da overstreket med teksten under.
+avlyst: true
+avlyst_tekst: Møtet utgår. Ny dato kommer.
 # Klokkeslett og sted er valgfrie. Klokkeslettet må stå i anførselstegn, f.eks. "19.30".
 klokkeslett: "19.30"
 sted:

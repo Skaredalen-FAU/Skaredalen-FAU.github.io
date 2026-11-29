@@ -5,7 +5,7 @@ import { formaterDato, hentSide } from '../lib/innhold';
 
 const side = await hentSide('moter');
 const { Content } = await render(side);
-const { neste_mote, klokkeslett, sted, deltakere, oppmote_skjema, oppmote_apner } = side.data;
+const { neste_mote, avlyst, avlyst_tekst, klokkeslett, sted, deltakere, oppmote_skjema, oppmote_apner } = side.data;
 const apnerKl = oppmote_apner ?? '19:20';
 const detaljer = [klokkeslett && `Kl. ${klokkeslett}`, sted].filter(Boolean).join(' · ');
 const { facebook } = (await hentSide('kontakt')).data;
@@ -22,11 +22,16 @@ const andreMoter = (side.data.andre_moter ?? [])
     <h2>Neste møte</h2>
     {
       neste_mote ? (
-        <div data-dato={neste_mote.toISOString().slice(0, 10)}>
+        <div data-dato={neste_mote.toISOString().slice(0, 10)} class:list={{ avlyst }}>
+          {avlyst && <p class="merke-avlyst">Utgår</p>}
           <p class="dato">{formaterDato(neste_mote)}</p>
           {detaljer && <p class="detaljer">{detaljer}</p>}
-          {deltakere && <p class="detaljer">{deltakere}</p>}
-          {oppmote_skjema && (
+          {avlyst ? (
+            <p class="avlyst-tekst">{avlyst_tekst ?? 'Møtet utgår. Ny dato kommer.'}</p>
+          ) : (
+            deltakere && <p class="detaljer">{deltakere}</p>
+          )}
+          {oppmote_skjema && !avlyst && (
             <p class="oppmote" hidden data-skjema={oppmote_skjema} data-apner={apnerKl}>
               <a class="knapp knapp-oppmote" rel="noopener">
                 Registrer oppmøte
