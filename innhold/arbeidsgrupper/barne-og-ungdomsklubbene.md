@@ -1,30 +1,53 @@
 ---
 navn: Barne- og ungdomsklubbene
 # Én setning om hva gruppen jobber med. Vises på kortet i oversikten.
-kort: Kommunen bemanner ikke lenger fritidsklubbene Jupiter og Space. FAU undersøker om tilbudet kan videreføres.
+kort: FAU starter opp igjen barne- og ungdomsklubbene Jupiter og Space fra nyåret, og trenger foreldre på vakt.
 # Skriv Aktiv, Under oppstart, Ferdig eller Avsluttet.
 status: Aktiv
 # Fylles bare inn når personen har sagt ja til å stå med navn.
 kontaktperson:
 rekkefolge: 3
+# Valgfri knapp øverst på gruppesiden, f.eks. til et påmeldingsskjema.
+knapp_tekst: Meld deg på som vakt
+knapp_lenke: https://forms.gle/NQop6GcVShEbFGDd7
 ---
 
-## Fritidsklubbene Jupiter og Space i Skåredalen
+## Jupiter og Space – barne- og ungdomsklubb
 
-FAU har fått beskjed fra Haugesund kommune om at kommunen, som følge av begrensede økonomiske rammer, ikke lenger vil bemanne fritidstilbudene Jupiter og Space i Skåredalen. Kommunen har valgt å flytte bemanningsressursen til en annen bydel, blant annet som følge av større pågang andre steder.
+FAU ønsker, med hjelp fra foreldre ved Skåredalen skole og Haugesund kommune, å starte opp igjen barne- og ungdomsklubbene Jupiter og Space fra og med nyåret. Klubbene skal være en trygg og inkluderende møteplass hvor barn og unge kan treffe venner, bli kjent med andre og ha det kjekt sammen i nærmiljøet.
 
-Kommunen har samtidig foreslått at FAU kan overta tidene som tidligere har vært benyttet til Jupiter og Space, og at aktivitetene eventuelt kan videreføres gjennom foreldre og andre frivillige.
+## Tider og sted
 
-FAU er kritisk til at ressursene overføres og tilbudet dermed avvikles. Vi mener dette er et viktig fritidstilbud for barn og unge i Skåredalen, og ønsker å drøfte saken videre med kommunen.
+### Jupiter – barneklubb (4.–7. trinn)
 
-## Kan du tenke deg å bidra?
+- Torsdager kl. 17.00–19.00
 
-På kort sikt ønsker vi likevel å undersøke om vi sammen kan opprettholde et tilbud til barna. Dersom Jupiter og Space skal drives videre, vil dette være avhengig av at foreldre og foresatte bidrar til organisering og gjennomføring.
+### Space – ungdomsklubb (8.–10. trinn)
 
-Vi kommer tilbake med mer informasjon om hvordan dette eventuelt kan organiseres. I mellomtiden ønsker vi gjerne å høre fra foreldre og foresatte som kan tenke seg å bidra. Dette er i første omgang kun en uforpliktende interessehenvendelse og innebærer ingen forpliktelse til å delta.
+- Torsdager kl. 19.30–21.30
 
-Meld gjerne din interesse til FAU på e-post: [skaredalenfau@gmail.com](mailto:skaredalenfau@gmail.com).
+Klubbene arrangeres på Skåredalen skole, i idrettsbygget. Begge klubbene disponerer 2. etasje ved hovedinngangen, inkludert gaming- og spillrommet. Jupiter disponerer også flerbrukshallen (parketthallen).
 
-## Veien videre
+Det vil som hovedregel ikke være mulig å kjøpe mat disse dagene, men følg med i Spond.
 
-FAU vil samtidig arbeide videre opp mot kommunen for å få belyst beslutningen og mulighetene for å få på plass et kommunalt drevet tilbud igjen.
+## Vi trenger foreldre på vakt
+
+For å få dette til er vi avhengige av at foreldre bidrar.
+
+Ved at hver forelder bidrar én til to kvelder i året, kan vi sammen gi barn og unge et ukentlig fritidstilbud gjennom hele skoleåret. Det er en relativt liten innsats for den enkelte, men skaper et tilbud som har stor verdi for mange barn og unge i Skåredalen.
+
+Vi setter nå opp vaktlister for perioden fra torsdag 14. januar 2027 og frem til påske. Vi ber også tidligere deltakere og foreldre som har meldt interesse, om å melde seg på nytt, slik at vi får en oppdatert oversikt.
+
+## Hva og hvordan?
+
+Som forelder på vakt er din viktigste oppgave å være en trygg og tilgjengelig voksen. Det kreves ingen særskilte forkunnskaper, og det vil være minimum tre voksne til stede på hver klubbkveld.
+
+Dersom tildelt tidspunkt i vaktlisten ikke passer, er den enkelte selv ansvarlig for å bytte vakt med andre. Spond benyttes til organisering og kommunikasjon.
+
+## Meld deg på
+
+Påmelding skjer via [påmeldingsskjemaet](https://forms.gle/NQop6GcVShEbFGDd7) eller gjennom klassens FAU-representant. Her på nettsiden finner du også informasjon om øvrig arbeid i FAU.
+
+Vi planlegger å publisere de første vaktlistene 21. desember, og oppfordrer derfor flest mulig til å melde seg før denne datoen. Det er også mulig å melde seg på senere.
+
+Vi håper mange ønsker å være med på å skape en sosial, trygg og inkluderende møteplass for barn og unge i nærmiljøet vårt.

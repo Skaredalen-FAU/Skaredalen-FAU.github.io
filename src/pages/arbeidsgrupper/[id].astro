@@ -43,6 +43,13 @@ const status = lesStatus(gruppe.data.status);
             <strong>Interessert i å bidra?</strong> <a href="/om/kontakt/">Ta kontakt med FAU</a>.
           </p>
         )}
+        {gruppe.data.knapp_tekst && gruppe.data.knapp_lenke && (
+          <p>
+            <a class="knapp" href={gruppe.data.knapp_lenke} rel="noopener">
+              {gruppe.data.knapp_tekst}
+            </a>
+          </p>
+        )}
       </div>
     )
   }
