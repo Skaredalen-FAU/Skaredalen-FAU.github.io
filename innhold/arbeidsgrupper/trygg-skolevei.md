@@ -1,7 +1,7 @@
 ---
 navn: Trygg skolevei
 # Én setning om hva gruppen jobber med. Vises på kortet i oversikten.
-kort: Kartlegger steder på skoleveien som oppleves som trafikkfarlige, og har meldt inn saker på Finns vei.
+kort: Kartlegger steder på skoleveien som oppleves som trafikkfarlige. Sakene registreres på Finns vei og skal samlet meldes til kommunen.
 # Skriv Aktiv, Under oppstart, Ferdig eller Avsluttet.
 status: Aktiv
 # Fylles bare inn når personen har sagt ja til å stå med navn.
