@@ -28,6 +28,8 @@ FAU ønsker, med hjelp fra foreldre ved Skåredalen skole og Haugesund kommune, 
 
 Klubbene arrangeres på Skåredalen skole, i idrettsbygget. Begge klubbene disponerer 2. etasje ved hovedinngangen, inkludert gaming- og spillrommet. Jupiter disponerer også flerbrukshallen (parketthallen).
 
+### Servering
+
 Det vil som hovedregel ikke være mulig å kjøpe mat disse dagene, men følg med i Spond.
 
 ## Vi trenger foreldre på vakt
