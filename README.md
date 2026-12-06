@@ -22,7 +22,7 @@ Alt innhold ligger i mappen [`innhold`](innhold). Du trenger ikke installere noe
 | Vedtekter (og høringen) | `innhold/vedtekter.md` |
 | E-post, telefon og Facebook-lenke | `innhold/kontakt.md` |
 | Teksten på forsiden | `innhold/forside.md` |
-| Saker under «Nytt fra FAU» på forsiden | `innhold/forsidesaker/` (én fil per sak, de tre nyeste vises, skjules med `vis: false`) |
+| Saker under «Nytt fra FAU» | `innhold/forsidesaker/` (én fil per sak. Nyeste vises øverst på forsiden, de fem neste i karusellen nederst, og alle ligger i arkivet på /nytt/. `vis: false` tar en sak bort fra forsiden) |
 | Boksen «Vi ønsker innspill» på forsiden | `innhold/innspill.md` (skjules med `vis: false`) |
 
 **Under oppføring:** Sider som ikke er ferdige har linjen `under_arbeid: true` øverst i filen. Den viser en gul melding om at mer informasjon kommer. Fjern linjen når siden er ferdig.

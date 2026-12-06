@@ -1,7 +1,9 @@
 ---
 tittel: Nytt møblement i idrettsanlegget
-# Datoen styrer rekkefølgen. Nyeste sak vises først.
+# Datoen styrer rekkefølgen. Nyeste sak vises øverst på forsiden.
 dato: 2026-11-06
+# Kort tekst som vises i karusellen nederst på forsiden.
+kort: Det slitte møblementet i idrettsanlegget er byttet ut, med støtte fra Sparebanken Norge og Skåredalen Velforening.
 bilde: /bilder/mobler/mobler-2.webp
 bilde_tekst: Langt ståbord med barkrakker i gangen i idrettsanlegget
 lenke: /arbeidsgrupper/mobler-til-idrettsanlegget/
@@ -10,7 +12,7 @@ lenketekst: Se flere bilder og les om prosjektet
 logoer:
   - fil: /bilder/mobler/sparebanken-norge.png
     navn: Sparebanken Norge
-# Sett til false for å ta saken bort fra forsiden.
+# Sett til false for å ta saken bort fra forsiden. Den ligger fortsatt i arkivet.
 vis: true
 ---
 

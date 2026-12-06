@@ -427,6 +427,135 @@ a:hover {
   }
 }
 
+.forsidesak.uten-bilde {
+  grid-template-columns: 1fr;
+}
+
+.arkiv .forsidesak-tekst h2 {
+  font-size: 1.4rem;
+  margin: 0 0 0.6rem;
+}
+
+.forsidesak {
+  scroll-margin-top: 1rem;
+}
+
+/* Karusell nederst på forsiden */
+.karusell-seksjon {
+  margin: 3rem 0 0;
+}
+
+.karusell-topp {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 0 0 0.75rem;
+}
+
+.karusell-topp h2 {
+  margin: 0;
+}
+
+.karusell-knapper {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.karusell-knapper[hidden] {
+  display: none;
+}
+
+.karusell-knapper button {
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 1px solid var(--kant);
+  border-radius: 50%;
+  background: var(--papir);
+  color: var(--gronn-mork);
+  font: inherit;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.karusell-knapper button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.karusell {
+  list-style: none;
+  margin: 0 0 1rem;
+  padding: 0 0 0.25rem;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 2rem) / 3);
+  gap: 1rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+}
+
+.karusell li {
+  scroll-snap-align: start;
+}
+
+.karusell-kort {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--papir);
+  border: 1px solid var(--kant);
+  border-radius: 0.9rem;
+  overflow: hidden;
+  color: var(--tekst);
+  text-decoration: none;
+}
+
+.karusell-kort:hover {
+  border-color: var(--gronn);
+  color: var(--tekst);
+}
+
+.karusell-kort img,
+.karusell-uten-bilde {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.karusell-uten-bilde {
+  background: var(--gronn-lys);
+}
+
+.karusell-tekst {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 0.9rem 1rem 1.1rem;
+  font-size: 0.95rem;
+}
+
+.karusell-tekst strong {
+  font-family: var(--overskrift);
+  font-size: 1.1rem;
+  line-height: 1.25;
+  color: var(--gronn-mork);
+}
+
+@media (max-width: 52rem) {
+  .karusell {
+    grid-auto-columns: calc((100% - 1rem) / 2);
+  }
+}
+
+@media (max-width: 40rem) {
+  .karusell {
+    grid-auto-columns: 85%;
+  }
+}
+
 /* Vanlige sider */
 
 .side {

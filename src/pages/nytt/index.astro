@@ -1,0 +1,13 @@
+---
+import Side from '../../layouts/Side.astro';
+import Sak from '../../components/Sak.astro';
+import { hentAlleSaker } from '../../lib/innhold';
+
+const saker = await hentAlleSaker();
+---
+
+<Side tittel="Nytt fra FAU" ingress="Alle saker fra FAU ved Skåredalen skole, med de nyeste først.">
+  <div class="forsidesaker arkiv">
+    {saker.map((sak) => <Sak sak={sak} overskrift="h2" />)}
+  </div>
+</Side>

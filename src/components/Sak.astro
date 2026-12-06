@@ -1,0 +1,40 @@
+---
+import { render, type CollectionEntry } from 'astro:content';
+import { formaterDato } from '../lib/innhold';
+
+interface Props {
+  sak: CollectionEntry<'forsidesaker'>;
+  overskrift?: 'h2' | 'h3';
+}
+
+const { sak, overskrift = 'h3' } = Astro.props;
+const { Content } = await render(sak);
+const Overskrift = overskrift;
+---
+
+<article class:list={['forsidesak', { 'uten-bilde': !sak.data.bilde }]} id={sak.id}>
+  {sak.data.bilde && <img src={sak.data.bilde} alt={sak.data.bilde_tekst ?? ''} loading="lazy" />}
+  <div class="forsidesak-tekst">
+    <p class="forsidesak-dato">{formaterDato(sak.data.dato).replace(/^\S+ /, '')}</p>
+    <Overskrift>{sak.data.tittel}</Overskrift>
+    <Content />
+    {
+      sak.data.lenke && (
+        <p>
+          <a href={sak.data.lenke}>{sak.data.lenketekst ?? 'Les mer'} →</a>
+        </p>
+      )
+    }
+    {
+      sak.data.logoer && sak.data.logoer.length > 0 && (
+        <ul class="logoer">
+          {sak.data.logoer.map((logo) => (
+            <li>
+              <img src={logo.fil} alt={logo.navn} loading="lazy" />
+            </li>
+          ))}
+        </ul>
+      )
+    }
+  </div>
+</article>

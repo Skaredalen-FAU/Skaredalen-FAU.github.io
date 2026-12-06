@@ -15,10 +15,15 @@ export async function hentArbeidsgrupper() {
   );
 }
 
-// Sakene på forsiden: de tre nyeste som ikke er skjult.
+// Alle saker til arkivet, nyeste først.
+export async function hentAlleSaker() {
+  const saker = await getCollection('forsidesaker');
+  return saker.sort((a, b) => b.data.dato.getTime() - a.data.dato.getTime());
+}
+
+// Sakene på forsiden: de som ikke er skjult, nyeste først.
 export async function hentForsidesaker() {
-  const saker = await getCollection('forsidesaker', (sak) => sak.data.vis !== false);
-  return saker.sort((a, b) => b.data.dato.getTime() - a.data.dato.getTime()).slice(0, 3);
+  return (await hentAlleSaker()).filter((sak) => sak.data.vis !== false);
 }
 
 // Alt som ikke gjenkjennes regnes som aktivt, så en skrivefeil ikke stopper publiseringen.

@@ -1,14 +1,15 @@
 ---
 import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
+import Sak from '../components/Sak.astro';
 import { formaterDato, hentForsidesaker, hentSide } from '../lib/innhold';
 
 const forside = await hentSide('forside');
 const { Content } = await render(forside);
 const { facebook, epost } = (await hentSide('kontakt')).data;
-const saker = await Promise.all(
-  (await hentForsidesaker()).map(async (sak) => ({ sak, Tekst: (await render(sak)).Content })),
-);
+// Nyeste sak vises øverst; de fem neste i karusellen nederst. Resten ligger i arkivet.
+const [nyeste, ...eldre] = await hentForsidesaker();
+const karusell = eldre.slice(0, 5);
 const innspill = await hentSide('innspill');
 const { Content: InnspillTekst } = await render(innspill);
 const innspillLenke = epost && `mailto:${epost}?subject=${encodeURIComponent('Innspill til FAU-møtet')}`;
@@ -50,35 +51,10 @@ const snarveier = [
     }
 
     {
-      saker.length > 0 && (
+      nyeste && (
         <section class="forsidesaker" aria-labelledby="nytt-fra-fau">
           <h2 id="nytt-fra-fau">Nytt fra FAU</h2>
-          {saker.map(({ sak, Tekst }) => (
-            <article class="forsidesak">
-              {sak.data.bilde && (
-                <img src={sak.data.bilde} alt={sak.data.bilde_tekst ?? ''} loading="lazy" />
-              )}
-              <div class="forsidesak-tekst">
-                <p class="forsidesak-dato">{formaterDato(sak.data.dato).replace(/^\S+ /, '')}</p>
-                <h3>{sak.data.tittel}</h3>
-                <Tekst />
-                {sak.data.lenke && (
-                  <p>
-                    <a href={sak.data.lenke}>{sak.data.lenketekst ?? 'Les mer'} →</a>
-                  </p>
-                )}
-                {sak.data.logoer && sak.data.logoer.length > 0 && (
-                  <ul class="logoer">
-                    {sak.data.logoer.map((logo) => (
-                      <li>
-                        <img src={logo.fil} alt={logo.navn} loading="lazy" />
-                      </li>
-                    ))}
-                  </ul>
-                )}
-              </div>
-            </article>
-          ))}
+          <Sak sak={nyeste} />
         </section>
       )
     }
@@ -114,5 +90,66 @@ const snarveier = [
         ))
       }
     </nav>
+
+    {
+      karusell.length > 0 && (
+        <section class="karusell-seksjon" aria-labelledby="flere-saker">
+          <div class="karusell-topp">
+            <h2 id="flere-saker">Flere saker fra FAU</h2>
+            <div class="karusell-knapper">
+              <button type="button" class="karusell-forrige" aria-label="Forrige saker">
+                ←
+              </button>
+              <button type="button" class="karusell-neste" aria-label="Neste saker">
+                →
+              </button>
+            </div>
+          </div>
+          <ul class="karusell">
+            {karusell.map((sak) => (
+              <li>
+                <a class="karusell-kort" href={`/nytt/#${sak.id}`}>
+                  {sak.data.bilde ? (
+                    <img src={sak.data.bilde} alt="" loading="lazy" />
+                  ) : (
+                    <span class="karusell-uten-bilde" aria-hidden="true" />
+                  )}
+                  <span class="karusell-tekst">
+                    <span class="forsidesak-dato">{formaterDato(sak.data.dato).replace(/^\S+ /, '')}</span>
+                    <strong>{sak.data.tittel}</strong>
+                    {sak.data.kort && <span>{sak.data.kort}</span>}
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+          <p>
+            <a href="/nytt/">Se alle saker i arkivet →</a>
+          </p>
+        </section>
+      )
+    }
   </div>
 </Base>
+
+<script is:inline>
+  // Pilknappene i karusellen blar én side om gangen, og skjules når alt får plass.
+  (() => {
+    const liste = document.querySelector('.karusell');
+    if (!liste) return;
+    const knapper = document.querySelector('.karusell-knapper');
+    const forrige = document.querySelector('.karusell-forrige');
+    const neste = document.querySelector('.karusell-neste');
+    const oppdater = () => {
+      const kanBla = liste.scrollWidth > liste.clientWidth + 2;
+      knapper.hidden = !kanBla;
+      forrige.disabled = liste.scrollLeft <= 2;
+      neste.disabled = liste.scrollLeft + liste.clientWidth >= liste.scrollWidth - 2;
+    };
+    forrige.addEventListener('click', () => liste.scrollBy({ left: -liste.clientWidth, behavior: 'smooth' }));
+    neste.addEventListener('click', () => liste.scrollBy({ left: liste.clientWidth, behavior: 'smooth' }));
+    liste.addEventListener('scroll', oppdater, { passive: true });
+    window.addEventListener('resize', oppdater);
+    oppdater();
+  })();
+</script>

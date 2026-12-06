@@ -79,6 +79,7 @@ const forsidesaker = defineCollection({
   schema: z.object({
     tittel: z.string(),
     dato: z.date(),
+    kort: tekst,
     bilde: tekst,
     bilde_tekst: tekst,
     lenke: tekst,
