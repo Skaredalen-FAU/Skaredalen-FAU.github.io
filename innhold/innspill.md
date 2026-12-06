@@ -1,7 +1,7 @@
 ---
 tittel: Vi ønsker innspill til neste FAU-møte
 # Sett til false for å skjule boksen på forsiden, f.eks. etter møtet.
-vis: true
+vis: false
 ---
 
 Vi samler informasjon og vil gjerne høre fra deg om disse to temaene:
