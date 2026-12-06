@@ -10,6 +10,8 @@ rekkefolge: 3
 # Valgfri knapp øverst på gruppesiden, f.eks. til et påmeldingsskjema.
 knapp_tekst: Meld deg på som vakt
 knapp_lenke: https://forms.gle/NQop6GcVShEbFGDd7
+# Valgfri kort tekst rett under knappen.
+knapp_merknad: Vi ønsker tilbakemelding før 21. desember, men det er også mulig å melde seg på etter dette.
 ---
 
 ## Jupiter og Space – barne- og ungdomsklubb

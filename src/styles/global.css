@@ -638,6 +638,11 @@ a:hover {
   color: var(--papir);
 }
 
+.knapp-merknad {
+  font-size: 0.95rem;
+  color: var(--dempet);
+}
+
 .knapper {
   display: flex;
   flex-wrap: wrap;

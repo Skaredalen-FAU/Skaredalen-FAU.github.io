@@ -50,6 +50,9 @@ const status = lesStatus(gruppe.data.status);
             </a>
           </p>
         )}
+        {gruppe.data.knapp_tekst && gruppe.data.knapp_lenke && gruppe.data.knapp_merknad && (
+          <p class="knapp-merknad">{gruppe.data.knapp_merknad}</p>
+        )}
       </div>
     )
   }

@@ -15,6 +15,7 @@ const arbeidsgrupper = defineCollection({
     lenke: tekst,
     knapp_tekst: tekst,
     knapp_lenke: tekst,
+    knapp_merknad: tekst,
     logoer: z
       .array(z.object({ fil: z.string(), navn: z.string() }))
       .nullable()
