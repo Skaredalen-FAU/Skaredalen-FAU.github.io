@@ -17,7 +17,7 @@ Sakene våre er lagt inn på [Finns vei](https://finnsvei.no). Prosjektet ble et
 
 ## Våre saker
 
-Besøk gjerne sakene og gi dem din støtte via lenkene under.
+Besøk gjerne sakene og gi dem din støtte via lenkene under. Ikke alle sakene handler direkte om hvordan veiene er utformet, men de gjelder forhold som likevel kan kreve oppmerksomhet og tiltak.
 
 1. [Høy fart ved fotgjengerfelt](https://finnsvei.no/sak/6bdf1200-75f6-439f-9f66-fa773434d8f5)
 2. [Svært redusert sikt – fortau leder ut i veibanen](https://finnsvei.no/sak/c5ca81d9-7d4a-4b30-b7e3-9a5344bdcb52)
