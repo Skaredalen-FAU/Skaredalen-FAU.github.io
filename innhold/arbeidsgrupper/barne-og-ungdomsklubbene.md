@@ -44,10 +44,4 @@ Vi setter nå opp vaktlister for perioden fra torsdag 14. januar 2027 og frem ti
 
 Dersom tildelt tidspunkt i vaktlisten ikke passer, er den enkelte selv ansvarlig for å bytte vakt med andre. Spond benyttes til organisering og kommunikasjon.
 
-## Meld deg på
-
-Benytt knappen «Meld deg på som vakt» øverst på siden for å melde deg på, eller ta kontakt med klassens FAU-representant. Her på nettsiden finner du også informasjon om øvrig arbeid i FAU.
-
 Vi planlegger å publisere de første vaktlistene 21. desember, og oppfordrer derfor flest mulig til å melde seg før denne datoen. Det er også mulig å melde seg på senere.
-
-Vi håper mange ønsker å være med på å skape en sosial, trygg og inkluderende møteplass for barn og unge i nærmiljøet vårt.
