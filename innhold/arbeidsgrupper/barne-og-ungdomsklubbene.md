@@ -46,7 +46,7 @@ Dersom tildelt tidspunkt i vaktlisten ikke passer, er den enkelte selv ansvarlig
 
 ## Meld deg på
 
-Påmelding skjer via [påmeldingsskjemaet](https://forms.gle/NQop6GcVShEbFGDd7) eller gjennom klassens FAU-representant. Her på nettsiden finner du også informasjon om øvrig arbeid i FAU.
+Benytt knappen «Meld deg på som vakt» øverst på siden for å melde deg på, eller ta kontakt med klassens FAU-representant. Her på nettsiden finner du også informasjon om øvrig arbeid i FAU.
 
 Vi planlegger å publisere de første vaktlistene 21. desember, og oppfordrer derfor flest mulig til å melde seg før denne datoen. Det er også mulig å melde seg på senere.
 
