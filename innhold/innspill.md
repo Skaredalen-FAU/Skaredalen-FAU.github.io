@@ -12,4 +12,4 @@ Vi ønsker å kartlegge hva barn og unge kan delta på her i dalen, utenom den s
 
 ### 2. Trygg skolevei
 
-Er det overganger, veier eller kryss på skoleveien som oppleves som utrygge? Fortell oss hvor, og gjerne hva som gjør stedet utrygt, for eksempel dårlig sikt, høy fart eller manglende fortau. Innspillene brukes i arbeidet med [trygg skolevei](/arbeidsgrupper/trygg-skolevei/).
+Er det overganger, veier eller kryss på skoleveien som oppleves som utrygge, for eksempel på grunn av dårlig sikt, høy fart eller manglende fortau? Meld gjerne stedet på [finnsvei.no](https://finnsvei.no) og send oss lenken på e-post, så blir saken knyttet til riktig sted. Du kan også sende oss en e-post direkte. Innspillene brukes i arbeidet med [trygg skolevei](/arbeidsgrupper/trygg-skolevei/).

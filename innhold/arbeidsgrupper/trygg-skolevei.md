@@ -25,4 +25,7 @@ Besøk gjerne sakene og gi dem din støtte via lenkene under.
 
 ## Kjenner du til et utrygt sted?
 
-Beskriv stedet som en sak på [finnsvei.no](https://finnsvei.no), og del lenken til saken med FAU på e-post til [skaredalenfau@gmail.com](mailto:skaredalenfau@gmail.com?subject=Trygg%20skolevei). Da kan vi følge den opp.
+Det er to måter å melde fra på:
+
+1. **Meld saken på [finnsvei.no](https://finnsvei.no)** og send lenken til FAU på e-post, gjerne med en kort beskrivelse. Dette er den beste måten, fordi saken da blir knyttet til et bestemt sted.
+2. **Send en e-post direkte til FAU** på [skaredalenfau@gmail.com](mailto:skaredalenfau@gmail.com?subject=Trygg%20skolevei).
