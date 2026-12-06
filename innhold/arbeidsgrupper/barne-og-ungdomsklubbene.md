@@ -16,6 +16,8 @@ knapp_lenke: https://forms.gle/NQop6GcVShEbFGDd7
 
 FAU ønsker, med hjelp fra foreldre ved Skåredalen skole og Haugesund kommune, å starte opp igjen barne- og ungdomsklubbene Jupiter og Space fra og med nyåret. Klubbene skal være en trygg og inkluderende møteplass hvor barn og unge kan treffe venner, bli kjent med andre og ha det kjekt sammen i nærmiljøet.
 
+Ved at hver forelder bidrar én til to kvelder i året, kan vi sammen gi barn og unge et ukentlig fritidstilbud gjennom hele skoleåret. Det er en relativt liten innsats for den enkelte, men skaper et tilbud som har stor verdi for mange barn og unge i Skåredalen.
+
 ## Tider og sted
 
 ### Jupiter – barneklubb (4.–7. trinn)
@@ -32,17 +34,11 @@ Klubbene arrangeres på Skåredalen skole, i idrettsbygget. Begge klubbene dispo
 
 Det vil som hovedregel ikke være mulig å kjøpe mat disse dagene, men følg med i Spond.
 
-## Vi trenger foreldre på vakt
-
-For å få dette til er vi avhengige av at foreldre bidrar.
-
-Ved at hver forelder bidrar én til to kvelder i året, kan vi sammen gi barn og unge et ukentlig fritidstilbud gjennom hele skoleåret. Det er en relativt liten innsats for den enkelte, men skaper et tilbud som har stor verdi for mange barn og unge i Skåredalen.
-
-Vi setter nå opp vaktlister for perioden fra torsdag 14. januar 2027 og frem til påske. Vi ber også tidligere deltakere og foreldre som har meldt interesse, om å melde seg på nytt, slik at vi får en oppdatert oversikt.
-
 ## Hva og hvordan?
 
 Som forelder på vakt er din viktigste oppgave å være en trygg og tilgjengelig voksen. Det kreves ingen særskilte forkunnskaper, og det vil være minimum tre voksne til stede på hver klubbkveld.
+
+Vi setter nå opp vaktlister for perioden fra torsdag 14. januar 2027 og frem til påske. Vi ber også tidligere deltakere og foreldre som har meldt interesse, om å melde seg på nytt, slik at vi får en oppdatert oversikt.
 
 Dersom tildelt tidspunkt i vaktlisten ikke passer, er den enkelte selv ansvarlig for å bytte vakt med andre. Spond benyttes til organisering og kommunikasjon.
 
