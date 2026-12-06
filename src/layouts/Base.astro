@@ -1,7 +1,7 @@
 ---
 import '@fontsource-variable/fraunces';
 import '../styles/global.css';
-import { hentSide } from '../lib/innhold';
+import { erAvsluttet, hentArbeidsgrupper, hentSide } from '../lib/innhold';
 
 interface Props {
   tittel?: string;
@@ -21,6 +21,10 @@ const meny = [
   { href: '/om/', tekst: 'Om FAU' },
 ];
 const sti = Astro.url.pathname;
+// Undermeny under Arbeidsgrupper: de gruppene som ikke er ferdige eller avsluttet.
+const grupper = (await hentArbeidsgrupper())
+  .filter((gruppe) => !erAvsluttet(gruppe.data.status))
+  .map((gruppe) => ({ href: gruppe.data.lenke ?? `/arbeidsgrupper/${gruppe.id}/`, tekst: gruppe.data.navn }));
 ---
 
 <!doctype html>
@@ -42,10 +46,21 @@ const sti = Astro.url.pathname;
           <ul>
             {
               meny.map((punkt) => (
-                <li>
+                <li class:list={{ 'har-undermeny': punkt.href === '/arbeidsgrupper/' }}>
                   <a href={punkt.href} aria-current={sti.startsWith(punkt.href) ? 'page' : undefined}>
                     {punkt.tekst}
                   </a>
+                  {punkt.href === '/arbeidsgrupper/' && grupper.length > 0 && (
+                    <ul class="undermeny" aria-label="Arbeidsgruppene">
+                      {grupper.map((gruppe) => (
+                        <li>
+                          <a href={gruppe.href} aria-current={sti === gruppe.href ? 'page' : undefined}>
+                            {gruppe.tekst}
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                 </li>
               ))
             }

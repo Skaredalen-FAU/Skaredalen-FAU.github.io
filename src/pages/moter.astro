@@ -100,7 +100,10 @@ const andreMoter = (side.data.andre_moter ?? [])
     const boks = document.querySelector('[data-dato]');
     if (!boks) return;
     const slutt = new Date(boks.dataset.dato + 'T23:59:59');
-    if (slutt < new Date()) boks.innerHTML = '<p class="dato">Dato kommer</p>';
+    if (slutt < new Date()) {
+      boks.classList.remove('avlyst');
+      boks.innerHTML = '<p class="dato">Dato kommer</p>';
+    }
 
     // Oppmøteknappen er skjult til valgt klokkeslett på møtedagen, uansett tidssonen på enheten.
     const oppmote = boks.querySelector('.oppmote');

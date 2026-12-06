@@ -153,6 +153,47 @@ a:hover {
   color: var(--papir);
 }
 
+/* Undermeny for arbeidsgruppene: nedtrekk på store skjermer, innrykket liste i mobilmenyen */
+.topp nav .har-undermeny {
+  position: relative;
+}
+
+.topp nav .har-undermeny > a::after {
+  content: ' ▾';
+  font-size: 0.8em;
+}
+
+.topp nav .undermeny {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 20;
+  min-width: 17rem;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 0;
+  padding: 0.4rem;
+  background: var(--papir);
+  border: 1px solid var(--kant);
+  border-radius: 0.6rem;
+  box-shadow: 0 8px 24px rgb(22 55 41 / 0.12);
+}
+
+.topp nav .har-undermeny:hover > .undermeny,
+.topp nav .har-undermeny:focus-within > .undermeny {
+  display: flex;
+}
+
+.topp nav .undermeny a {
+  white-space: nowrap;
+}
+
+.topp nav .undermeny a[aria-current='page'] {
+  background: var(--gronn-lys);
+  color: var(--gronn-mork);
+}
+
 .menyknapp {
   display: none;
   font: inherit;
@@ -185,6 +226,26 @@ a:hover {
 
   .topp nav a {
     padding: 0.65rem 0.75rem;
+  }
+
+  .topp nav .undermeny {
+    display: flex;
+    position: static;
+    min-width: 0;
+    padding: 0 0 0 1rem;
+    background: none;
+    border: none;
+    box-shadow: none;
+  }
+
+  .topp nav .undermeny a {
+    white-space: normal;
+    font-size: 0.95rem;
+    color: var(--dempet);
+  }
+
+  .topp nav .har-undermeny > a::after {
+    content: '';
   }
 }
 
