@@ -34,4 +34,6 @@ Varigheten varierer også, men et FAU-møte tar som regel rundt en time.
 
 ## Melde inn en sak
 
-Har du en sak du ønsker at FAU skal ta opp? Send den til oss på e-post i god tid før møtet, eller ta kontakt med klassekontaktene/FAU-representantene i din klasse.
+Har du en sak du ønsker at FAU skal ta opp? Send den til oss på [e-post](mailto:skaredalenfau@gmail.com?subject=Sak%20til%20FAU) i god tid før møtet, eller ta kontakt med klassekontaktene/FAU-representantene i din klasse.
+
+FAU jobber med saker som gjelder fellesskapet av elever og foreldre ved skolen. Saker som gjelder enkeltelever eller enkeltpersoner tas direkte med kontaktlærer eller skolens ledelse.

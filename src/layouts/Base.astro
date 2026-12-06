@@ -21,7 +21,7 @@ const meny = [
   { href: '/om/', tekst: 'Om FAU' },
 ];
 const sti = Astro.url.pathname;
-// Undermeny under Arbeidsgrupper: de gruppene som ikke er ferdige eller avsluttet.
+// Undermenyen: arbeidsgruppene som ikke er ferdige eller avsluttet.
 const grupper = (await hentArbeidsgrupper())
   .filter((gruppe) => !erAvsluttet(gruppe.data.status))
   .map((gruppe) => ({ href: gruppe.data.lenke ?? `/arbeidsgrupper/${gruppe.id}/`, tekst: gruppe.data.navn }));
@@ -46,21 +46,10 @@ const grupper = (await hentArbeidsgrupper())
           <ul>
             {
               meny.map((punkt) => (
-                <li class:list={{ 'har-undermeny': punkt.href === '/arbeidsgrupper/' }}>
+                <li>
                   <a href={punkt.href} aria-current={sti.startsWith(punkt.href) ? 'page' : undefined}>
                     {punkt.tekst}
                   </a>
-                  {punkt.href === '/arbeidsgrupper/' && grupper.length > 0 && (
-                    <ul class="undermeny" aria-label="Arbeidsgruppene">
-                      {grupper.map((gruppe) => (
-                        <li>
-                          <a href={gruppe.href} aria-current={sti === gruppe.href ? 'page' : undefined}>
-                            {gruppe.tekst}
-                          </a>
-                        </li>
-                      ))}
-                    </ul>
-                  )}
                 </li>
               ))
             }
@@ -68,6 +57,23 @@ const grupper = (await hentArbeidsgrupper())
         </nav>
       </div>
     </header>
+    <div class="undermeny">
+      <div class="ramme undermeny-inn">
+        <nav aria-label="Arbeidsgrupper">
+          <span class="undermeny-etikett">Arbeidsgrupper:</span>
+          <ul>
+            {grupper.map((gruppe) => (
+              <li>
+                <a href={gruppe.href} aria-current={sti === gruppe.href ? 'page' : undefined}>
+                  {gruppe.tekst}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+        <a class="meld-sak" href="/moter/#melde-inn-en-sak">Meld sak</a>
+      </div>
+    </div>
 
     <main id="innhold">
       <slot />

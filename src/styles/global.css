@@ -153,45 +153,90 @@ a:hover {
   color: var(--papir);
 }
 
-/* Undermeny for arbeidsgruppene: nedtrekk på store skjermer, innrykket liste i mobilmenyen */
-.topp nav .har-undermeny {
-  position: relative;
-}
-
-.topp nav .har-undermeny > a::after {
-  content: ' ▾';
-  font-size: 0.8em;
-}
-
-.topp nav .undermeny {
-  display: none;
-  position: absolute;
-  top: 100%;
-  left: 0;
-  z-index: 20;
-  min-width: 17rem;
-  flex-direction: column;
-  flex-wrap: nowrap;
-  gap: 0;
-  padding: 0.4rem;
+/* Permanent undermeny med arbeidsgruppene og «Meld sak» */
+.undermeny {
   background: var(--papir);
-  border: 1px solid var(--kant);
-  border-radius: 0.6rem;
-  box-shadow: 0 8px 24px rgb(22 55 41 / 0.12);
+  border-bottom: 1px solid var(--kant);
 }
 
-.topp nav .har-undermeny:hover > .undermeny,
-.topp nav .har-undermeny:focus-within > .undermeny {
+.undermeny-inn {
   display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding-top: 0.35rem;
+  padding-bottom: 0.35rem;
 }
 
-.topp nav .undermeny a {
+.undermeny nav {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem 0.5rem;
+  min-width: 0;
+  flex: 1;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.undermeny-etikett {
+  flex-shrink: 0;
+  font-size: 0.85rem;
+  color: var(--dempet);
+}
+
+.undermeny ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 0.1rem;
+}
+
+.undermeny ul a {
+  display: block;
+  padding: 0.25rem 0.55rem;
+  border-radius: 0.4rem;
+  font-size: 0.85rem;
+  color: var(--dempet);
+  text-decoration: none;
   white-space: nowrap;
 }
 
-.topp nav .undermeny a[aria-current='page'] {
-  background: var(--gronn-lys);
+.undermeny ul a:hover {
   color: var(--gronn-mork);
+  background: var(--gronn-lys);
+}
+
+.undermeny ul a[aria-current='page'] {
+  color: var(--gronn-mork);
+  font-weight: 600;
+}
+
+.meld-sak {
+  flex-shrink: 0;
+  margin-left: auto;
+  padding: 0.3rem 0.9rem;
+  border-radius: 0.4rem;
+  background: var(--gul);
+  color: var(--gronn-mork);
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.meld-sak:hover {
+  background: #f2b65c;
+  color: var(--gronn-mork);
+}
+
+@media (max-width: 40rem) {
+  .undermeny-etikett {
+    display: none;
+  }
+
+  /* Toner ut høyre kant så det synes at listen kan sveipes */
+  .undermeny nav {
+    mask-image: linear-gradient(to right, #000 80%, transparent);
+  }
 }
 
 .menyknapp {
@@ -226,26 +271,6 @@ a:hover {
 
   .topp nav a {
     padding: 0.65rem 0.75rem;
-  }
-
-  .topp nav .undermeny {
-    display: flex;
-    position: static;
-    min-width: 0;
-    padding: 0 0 0 1rem;
-    background: none;
-    border: none;
-    box-shadow: none;
-  }
-
-  .topp nav .undermeny a {
-    white-space: normal;
-    font-size: 0.95rem;
-    color: var(--dempet);
-  }
-
-  .topp nav .har-undermeny > a::after {
-    content: '';
   }
 }
 
