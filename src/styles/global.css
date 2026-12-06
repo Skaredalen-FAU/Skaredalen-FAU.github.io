@@ -638,6 +638,10 @@ a:hover {
   color: var(--papir);
 }
 
+.boks.bidra {
+  margin-top: 2rem;
+}
+
 .knapp-merknad {
   font-size: 0.95rem;
   color: var(--dempet);

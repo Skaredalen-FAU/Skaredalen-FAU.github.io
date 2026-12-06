@@ -23,15 +23,36 @@ const status = lesStatus(gruppe.data.status);
   <p><span class:list={['merke', status.klasse]}>{status.navn}</span></p>
 
   {
-    avsluttet ? (
+    avsluttet && (
       <div class="boks">
         <p>
           {status.navn === 'Ferdig' ? 'Dette prosjektet er gjennomført.' : 'Denne saken er avsluttet.'} Har du spørsmål om
           arbeidet? <a href="/om/kontakt/">Ta kontakt med FAU</a>.
         </p>
       </div>
-    ) : (
+    )
+  }
+
+  {
+    !avsluttet && gruppe.data.knapp_tekst && gruppe.data.knapp_lenke && (
       <div class="boks">
+        <p>
+          <a class="knapp" href={gruppe.data.knapp_lenke} rel="noopener">
+            {gruppe.data.knapp_tekst}
+          </a>
+        </p>
+        {gruppe.data.knapp_merknad && <p class="knapp-merknad">{gruppe.data.knapp_merknad}</p>}
+      </div>
+    )
+  }
+
+  <div class="tekst">
+    <Content />
+  </div>
+
+  {
+    !avsluttet && (
+      <div class="boks bidra">
         {gruppe.data.kontaktperson ? (
           <p>
             <strong>Kontaktperson:</strong> {gruppe.data.kontaktperson}
@@ -43,23 +64,9 @@ const status = lesStatus(gruppe.data.status);
             <strong>Interessert i å bidra?</strong> <a href="/om/kontakt/">Ta kontakt med FAU</a>.
           </p>
         )}
-        {gruppe.data.knapp_tekst && gruppe.data.knapp_lenke && (
-          <p>
-            <a class="knapp" href={gruppe.data.knapp_lenke} rel="noopener">
-              {gruppe.data.knapp_tekst}
-            </a>
-          </p>
-        )}
-        {gruppe.data.knapp_tekst && gruppe.data.knapp_lenke && gruppe.data.knapp_merknad && (
-          <p class="knapp-merknad">{gruppe.data.knapp_merknad}</p>
-        )}
       </div>
     )
   }
-
-  <div class="tekst">
-    <Content />
-  </div>
 
   {
     gruppe.data.logoer && gruppe.data.logoer.length > 0 && (
