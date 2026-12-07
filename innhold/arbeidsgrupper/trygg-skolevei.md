@@ -23,6 +23,7 @@ Besøk gjerne sakene og gi dem din støtte via lenkene under. Ikke alle sakene h
 2. [Svært redusert sikt – fortau leder ut i veibanen](https://finnsvei.no/sak/c5ca81d9-7d4a-4b30-b7e3-9a5344bdcb52)
 3. [Konflikt mellom lek og trafikk](https://finnsvei.no/sak/e1d6c925-5def-4685-903f-c1baa99b0bc7)
 4. [Spesielt utsatt fotgjengerfelt for de minste som krysser alene – høy fart og lite synlighet](https://finnsvei.no/sak/63ec6c4e-81ca-4434-93f4-c3704c381244)
+5. [Mange kryssende barn – høy fart](https://finnsvei.no/sak/f291631e-0851-4d90-a7d8-74f50c74ab66)
 
 ## Kjenner du til et utrygt sted?
 
